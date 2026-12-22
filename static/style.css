@@ -1,0 +1,87 @@
+/* ===== Background Image ===== */
+body {
+    background: url("/static/bg.jpg.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Light soft overlay on background */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65); /* makes BG lighter */
+    backdrop-filter: blur(1px);
+    z-index: -1;
+}
+
+/* ===== Dark Glass Card ===== */
+.glass-card {
+    background: rgba(8, 12, 20, 0.88); /* DARK card */
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Optional subtle glow on hover */
+.glass-card:hover {
+    box-shadow: 0 0 35px rgba(0, 140, 255, 0.35);
+}
+
+/* Base input styling */
+input[type="password"],
+input[type="text"] {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    color: white;
+    padding: 14px 16px;
+    transition: all 0.3s ease;
+}
+
+/* Soft Blue Focus Glow */
+input[type="password"]:focus,
+input[type="text"]:focus {
+    outline: none;
+    border: 1px solid #3b82f6;  /* soft blue */
+    box-shadow:
+        0 0 0 3px rgba(59, 130, 246, 0.25),   /* subtle ring */
+        0 0 18px rgba(59, 130, 246, 0.35);    /* soft outer glow */
+}
+
+/* Strength Fill (keep Tailwind colors working) */
+.strength-fill {
+    position: relative;
+}
+
+/* Magical Glow Orb */
+.strength-fill::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(circle,
+        rgba(59,130,246,0.95) 0%,
+        rgba(59,130,246,0.6) 40%,
+        rgba(59,130,246,0.2) 70%,
+        transparent 80%
+    );
+    filter: blur(4px);
+    animation: pulseGlow 1.5s infinite ease-in-out;
+}
+
+/* Pulse Animation */
+@keyframes pulseGlow {
+    0%   { transform: translateY(-50%) scale(1); opacity: 0.9; }
+    50%  { transform: translateY(-50%) scale(1.3); opacity: 0.6; }
+    100% { transform: translateY(-50%) scale(1); opacity: 0.9; }
+}
