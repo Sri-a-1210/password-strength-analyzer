@@ -1,2 +1,90 @@
-# password-strength-analyzer
-A Flask-based cybersecurity web application that evaluates password strength and detects exposure in known data breaches.
+# 🔐 Password Strength Analyzer and Breach Detection Tool
+
+A cybersecurity web application designed to evaluate password strength and identify passwords exposed in known data breaches.
+
+## 📌 Project Overview
+
+This project helps users understand password security and encourages safer password practices through strength analysis and breach detection.
+
+## ✨ Features
+
+- Password strength analysis
+- Visual password strength indicator
+- Password breach detection
+- Interactive and user-friendly interface
+- Modern glassmorphism UI
+
+## 🛠️ Technologies Used
+
+- Python
+- Flask
+- HTML5
+- CSS3
+- JavaScript
+- Requests
+- Gunicorn
+
+## 📂 Project Structure
+
+```text
+password-strength-analyzer/
+├── static/
+│   ├── bg.jpg.jpeg
+│   ├── script.js
+│   └── style.css
+├── templates/
+│   └── index.html
+├── utils/
+│   ├── breach_check.py
+│   └── strength.py
+├── app.py
+├── Procfile
+├── requirements.txt
+└── README.md
+```
+
+## 🚀 Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Sri-a-1210/password-strength-analyzer.git
+cd password-strength-analyzer
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the application
+
+```bash
+python app.py
+```
+
+### 4. Open in your browser
+
+http://127.0.0.1:5000
+
+## 🎯 Project Objectives
+
+- Promote cybersecurity awareness.
+- Help users identify weak and compromised passwords.
+- Encourage secure password practices.
+- Demonstrate Python and web development skills.
+
+## ⚠️ Disclaimer
+
+This project is developed for educational and cybersecurity awareness purposes. Use sample passwords rather than actual account passwords when testing.
+
+## 👩‍💻 Developer
+
+**Srinithi A**
+
+B.Sc. Information Technology
+
+---
+
+⭐ If you find this project useful, consider starring the repository!
