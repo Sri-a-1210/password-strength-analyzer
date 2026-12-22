@@ -46,7 +46,7 @@ function updateUI(data) {
 
     const entropyDisplay = document.getElementById("entropyScore");
     entropyDisplay.textContent =
-        `Entropy (log10 guesses): ${data.entropy.toFixed(2)}`;
+            `Estimated Guesses (log10): ${data.entropy.toFixed(2)}`;
 
     strengthBar.style.transition = "width 0.4s ease-in-out";
     strengthBar.style.width = `${(data.score + 1) * 20}%`;
