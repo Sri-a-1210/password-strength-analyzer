@@ -75,6 +75,11 @@ http://127.0.0.1:5000
 - Encourage secure password practices.
 - Demonstrate Python and web development skills.
 
+## 📸 Application Preview
+
+<img width="1276" height="772" alt="image" src="https://github.com/user-attachments/assets/123d0e15-3381-4a53-9c08-90f67c12edd1" />
+
+
 ## ⚠️ Disclaimer
 
 This project is developed for educational and cybersecurity awareness purposes. Use sample passwords rather than actual account passwords when testing.
