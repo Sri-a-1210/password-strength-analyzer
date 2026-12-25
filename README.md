@@ -64,9 +64,11 @@ pip install -r requirements.txt
 python app.py
 ```
 
-### 4. Open in your browser
+## 🌐 Live Demo
 
-http://127.0.0.1:5000
+[Click here to try the Password Strength Analyzer](https://password-strength-analyzer-abyr.onrender.com)
+
+Note: The application may take a minute to load due to Render's free hosting plan. Use sample passwords only.
 
 ## 🎯 Project Objectives
 
